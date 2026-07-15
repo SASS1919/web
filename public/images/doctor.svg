@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960" role="img" aria-label="원장 프로필 사진">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#191b1d"/>
+      <stop offset="1" stop-color="#0d0f10"/>
+    </linearGradient>
+    <pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="26" stroke="#c4a468" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="960" fill="url(#g)"/>
+  <rect width="720" height="960" fill="url(#p)"/>
+  <rect x="10" y="10" width="700" height="940" fill="none" stroke="#c4a468" stroke-opacity="0.18" stroke-dasharray="6 8" rx="10"/>
+  <g fill="none" stroke="#c4a468" stroke-opacity="0.5" stroke-width="1.6" transform="translate(344 450)">
+    <rect x="0" y="0" width="32" height="26" rx="3"/>
+    <circle cx="16" cy="13" r="6"/>
+    <path d="M0 26 L11 15 L20 22 L27 16 L32 20"/>
+  </g>
+  <text x="50%" y="496" fill="#e9e5dd" font-family="Pretendard, -apple-system, sans-serif" font-size="28" font-weight="700" text-anchor="middle">원장 프로필 사진</text>
+  <text x="50%" y="520" fill="#6f6c66" font-family="Pretendard, -apple-system, sans-serif" font-size="18" text-anchor="middle">이안(IAN) 원장 · 교체 예정</text>
+</svg>
